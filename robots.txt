@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://json-schema.pages.dev/sitemap.xml
